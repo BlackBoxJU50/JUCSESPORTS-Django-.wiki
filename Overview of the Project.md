@@ -1,0 +1,5 @@
+## Overview of the project
+
+The JU CSE Sports Portal is a web-based application designed to streamline the management of sports activities within the Computer Science and Engineering department at Jahangirnagar University. The portal supports essential functions such as player registration, event scheduling, ranking updates, and inventory tracking. It caters to multiple user groups, including players, managers, administrators, staff, alumni, and guests, with each role having tailored access to ensure efficiency and transparency.
+
+The target platform for the portal is the web, making it easily accessible from desktops and mobile devices. The visual style is clean and user-friendly, emphasizing clarity and intuitive navigation, while the audio style focuses on simple notification sounds to indicate important actions such as successful registration, event updates, or error messages.
