@@ -25,4 +25,4 @@ o Audio: Soft “pop” sound when opening or closing an image.
  Inventory Management Screen (for staff/admin)
 o Allows staff to approve equipment requests and update inventory.
 o Visual: Form layout with list of items and availability status.
-o Audio: Alert sound when stock is updated or a request is denied.
+o Audio: Alert sound when stock is updated or a request is denied. ok
