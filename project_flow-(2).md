@@ -40,7 +40,7 @@ This section describes the basic screens of the JU CSE Sports Portal project and
 
 ---
 
-## 3.2 Screen Flow Diagram
+## 3.2 Screen Flow Diagram below
 
 ```mermaid
 flowchart TD
