@@ -1,57 +1,60 @@
-## 5. Usage
+# JU CSE Sports Portal - Usage Guide
 
-User Login & Registration
+Welcome to the **JU CSE Sports Portal**! This portal is designed to manage and streamline sports events, registrations, results, and communication for the Department of Computer Science & Engineering at Jahangirnagar University.
 
-Players, managers, staff, and administrators log in with their credentials.
+## 🏁 Getting Started
 
-Successful login → User is redirected to their role-specific dashboard.
+### Requirements
+Before using the portal, ensure you have the following:
 
-Failed login → Error message with an alert sound.
+- A modern web browser (e.g., Chrome, Firefox, Edge)
+- An active internet connection
+- Valid login credentials (provided by admin or faculty)
 
-Event Participation
+---
 
-Players register for events through the Event & Fixture screen.
+## 🧑‍💼 For Students
 
-Managers approve participation and finalize team rosters.
+### ✅ Registration
+- Visit the home page.
+- Click on **Register** to create a new account.
+- Choose your role as *Student* and enter the required details.
+- Once registered, you can log in and access the dashboard.
 
-Once confirmed, players receive a notification sound and updated event details.
+### 🏆 Join Sports Events
+- Navigate to the **Events** section.
+- Browse upcoming tournaments or matches.
+- Click **Join** on your preferred event.
+- You can track your registration status from your dashboard.
 
-Event Scheduling
+### 📜 View Results
+- Go to the **Results** tab.
+- Select a sport or event to view scores and outcomes.
+- Past records are also accessible for review.
 
-Managers create or edit fixtures.
+---
 
-The system updates the calendar view, visible to all roles.
+## 👨‍🏫 For Faculty/Admin
 
-Trigger: When a fixture is saved, all registered players receive a notification.
+### 🛠️ Event Management
+- Log in with admin credentials.
+- Navigate to the **Admin Panel** > **Manage Events**.
+- Create, edit, or delete sports events and match schedules.
 
-Ranking Updates
+### 📋 Player Management
+- Approve or reject student registrations.
+- Assign teams and create match brackets.
 
-After each match, administrators update player/team rankings.
+### 🏅 Publish Results
+- Update scores and match outcomes.
+- Publish results to make them visible to all users.
 
-Leaderboards refresh automatically.
+---
 
-Trigger: Ranking changes → Notification sound + highlighted update.
+## 🛠️ Technical Usage (For Developers)
 
-Inventory Requests
+Clone the repository:
 
-Players/managers request sports equipment.
-
-Staff review requests and approve/deny them.
-
-Approved request → Confirmation message; Denied request → Alert sound.
-
-Gallery Interaction
-
-Users view photos/videos from past events.
-
-Managers/admins upload new media files.
-
-Clicking an image → Enlarged preview with a closing “pop” sound.
-
-Announcements
-
-Administrators can post important notices (e.g., new events, rule changes).
-
-Announcement appears on the dashboard of all users.
-
-Audio: Notification tone when a new announcement is posted.
+```bash
+git clone https://github.com/your-username/ju-cse-sports-portal.git
+cd ju-cse-sports-portal
